@@ -37,35 +37,3 @@ The video below shows the final output of the simulation.
     <img src="./Demo.gif">
 </p>
 
-------------------------------------------
-### Prerequisites
-
-[Python 3.1+](https://www.python.org/downloads/)
-
-------------------------------------------
-### Installation
-
- * Step I: Clone the Repository
-```sh
-      $ git clone https://github.com/mihir-m-gandhi/Traffic-Intersection-Simulation-with-Stats
-```
-  * Step II: Install the required packages
-```sh
-      # On the terminal, move into Traffic-Intersection-Simulation-with-Stats directory
-      $ cd Traffic-Intersection-Simulation-with-Stats
-      $ pip install pygame
-```
-* Step III: Run the code
-```sh
-      # To run simulation
-      $ python simulation.py
-```
-
-------------------------------------------
-### Author
-
-Mihir Gandhi - [mihir-m-gandhi](https://github.com/mihir-m-gandhi)
-
-------------------------------------------
-### License
-This project is licensed under the MIT - see the [LICENSE](./LICENSE) file for details.
